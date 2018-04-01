@@ -7,7 +7,7 @@
 2. `x-cytoscape` 
 3. `x-tabbox` 
 
-Built for a mashup project/expirement. Going to built for a simple stamping animation program. 
+Built for a mashup project/experiment for a simple stamping animation program. 
 Expected Completion: 5/31/2018 
 
 **Components/Plugins from X-Tag**
